@@ -1,0 +1,2 @@
+cut -d , -f 2 <<< "Website,Domain,DNS,SMTP,5005"
+
